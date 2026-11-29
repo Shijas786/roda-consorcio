@@ -55,7 +55,7 @@ cent and confirms in about a second.
 
 - Repository: https://github.com/Shijas786/roda-consorcio
 - Live app: https://shijas786.github.io/roda-consorcio/
-- Demo video: TBD
+- Demo video (backup cut): https://shijas786.github.io/roda-consorcio/roda-demo.mp4
 - Factory: https://sepolia.arbiscan.io/address/0x2Dbcc0d7815dF11020C188943760b4d92AE2ac05
 
 ## What is live, what is not
@@ -66,6 +66,36 @@ cent and confirms in about a second.
 | Create, join, pay, bid, settle, repay, withdraw in the web app | Passkey sign-in and sponsored gas (a wallet and test ETH are still needed) |
 | USDG allowlisted, one USDG circle open | Real USDG volume: the demo circles run on the tUSD faucet token |
 | Live event feed and counters read straight from the chain | Audit |
+
+## Verified rules and eligibility
+
+- Event period: February 8-28, 2027; submission deadline February 28, 2027, 11:59 PM BRT. HackQuest shows the
+  submission window as February 8, 2027 03:01 through March 1, 2027 02:59 (the same instant in UTC).
+- Open to individuals and teams worldwide, so solo entry is allowed and entrants from India qualify, except for
+  sanctioned jurisdictions or people for whom participation would be unlawful. Participants must be at least 18.
+- Submissions may be new work or existing work adjusted during the Buildathon, but the adjustment must be more
+  than trivial. They must be functional, demonstrable, documented, and deployed on Arbitrum Sepolia, Arbitrum One,
+  or a custom Orbit chain.
+- Judging: smart-contract quality, product-market fit, innovation and creativity, and real problem solving.
+  Extra consideration is given to Paxos USDG integration.
+
+## Registration and submission checklist
+
+- HackQuest account: `shijaspangode1@gmail.com`; email verified and registration completed on November 29, 2026.
+- Public repository: ready.
+- Live demo: ready at https://shijas786.github.io/roda-consorcio/.
+- Backup demo video: ready at https://shijas786.github.io/roda-consorcio/roda-demo.mp4. Re-record the final cut
+  after the event-window improvements so the video matches the submitted product.
+- Write-up: this file plus the README.
+
+## Exact steps left
+
+1. During February 8-28, 2027, make a non-trivial event-window improvement (the first candidate is passkey /
+   link-based joining with sponsored gas, then the projector-style round-night view).
+2. Re-record the demo video from the live public URL and replace `web/public/roda-demo.mp4` or upload the final
+   video wherever HackQuest accepts it.
+3. Open the HackQuest project submission form, submit Roda before February 28, 2027, 11:59 PM BRT, and tell Albert
+   before the final submit click.
 
 ## Next (during the event window)
 
